@@ -15,8 +15,8 @@ CS undergraduate (class of 2027) in Surat, building AI/ML and GenAI applications
 - **App development:** FastAPI, Streamlit, React, Firebase
 - **BI and tools:** Power BI, Tableau, Git
 
-## 🌱 Currently Learning
-Advanced Deep Learning and Full-stack AI Deployment at CDMI
+## 🎓 Training
+Completed a course at CDMI, including Advanced Deep Learning and Full-stack AI Deployment
 
 ## 📫 Contact
 [LinkedIn](https://www.linkedin.com/in/smit-kyada-sk0510) · smitkyada28@gmail.com
