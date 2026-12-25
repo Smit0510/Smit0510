@@ -1,12 +1,17 @@
 # Hi, I'm Smit Kyada 👋
 
 CS undergraduate (class of 2027) in Surat, building AI/ML and GenAI applications.
-**Open to AI/ML, GenAI, Python and data analyst internships.**
+**Open to AI/ML, GenAI, Python and data analyst internships and freelance projects.**
 
 ## 🚀 Featured Projects
-- [Aura AI](https://github.com/Smit0510/aura-ai): full-stack AI SaaS with multi-provider LLM routing, image generation and payments
-- [Jarvis](https://github.com/Smit0510/jarvis-ai-assistant): desktop assistant with document analysis, web search and voice output
-- [ML Portfolio](https://github.com/Smit0510/machine-learning-portfolio): machine learning projects
+- [Aura AI](https://github.com/Smit0510/aura-ai): multilingual AI platform (demo)
+- [Jarvis](https://github.com/Smit0510/jarvis-ai-assistant): macOS AI assistant
+- [IPL Win Predictor](https://github.com/Smit0510/ipl-win-predictor): XGBoost apps for match outcomes
+- [Insurance Premium Predictor](https://github.com/Smit0510/insurance-premium-predictor): Random Forest with a Streamlit app
+- [NLP Projects](https://github.com/Smit0510/nlp-projects): sentiment, spam detection and text generation
+- [Deep Learning Vision](https://github.com/Smit0510/deep-learning-vision): CNN image classification
+- [Business Intelligence](https://github.com/Smit0510/business-intelligence): data cleaning, Tableau and Power BI
+- [ML Portfolio](https://github.com/Smit0510/machine-learning-portfolio): classification and regression
 
 ## 🛠️ Tech Stack
 - **Languages:** Python, JavaScript, SQL
